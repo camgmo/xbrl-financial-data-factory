@@ -1,0 +1,13 @@
+{
+  "salida": ".",
+  "trabajos": [
+    {
+      "codigo_entidad": "21",
+      "tipo_entidad": "39",
+      "desde": "1q2025",
+      "hasta": "4q2025",
+      "alcance": "consolidado",
+      "nombre_archivo": "enka.xbrl"
+    }
+  ]
+}
